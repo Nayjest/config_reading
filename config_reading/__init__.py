@@ -11,4 +11,5 @@ __all__ = [
     "read_toml_config",
     "read_yaml_config",
     "read_json_config",
+    "read_config",
 ]

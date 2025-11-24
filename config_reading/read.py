@@ -4,7 +4,7 @@ from importlib.metadata import entry_points
 
 def read_config(config_path: str | os.PathLike = "config.toml") -> dict | object:
     config_ext = os.path.splitext(config_path)[1].lower().lstrip(".")
-    for entry_point in entry_points(group="config.loaders"):
+    for entry_point in entry_points(group="config_reading.readers"):
         if config_ext == entry_point.name:
             loader = entry_point.load()
             config_data = loader(config_path)
