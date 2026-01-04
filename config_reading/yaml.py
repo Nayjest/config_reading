@@ -8,7 +8,7 @@ def read_yaml_config(config_path: str) -> dict:
     except ImportError as e:
         raise ImportError(
             "Missing optional dependency 'PyYAML'. "
-            "For using YAML configuration files with LM-Proxy, "
+            "For using YAML configuration files, "
             "please install it with the following command: 'pip install pyyaml'."
         ) from e
 
