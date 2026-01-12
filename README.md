@@ -34,4 +34,4 @@ You can add new config formats by registering entry points in your own package.
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-© 2025 Vitalii Stepanenko
+© 2025–2026 [Vitalii Stepanenko](mailto:mail@vitaliy.in)
